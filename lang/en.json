@@ -7,7 +7,8 @@
         "parkingVideoTitle": "Parallel & L-Parking Tutorial - Kaan Aydeniz",
         "2048Title": "2048 Game - Kaan Aydeniz",
         "frictionRallyTitle": "Friction Rally - Kaan Aydeniz",
-        "traceDietTitle": "TraceDiet - Kaan Aydeniz"
+        "traceDietTitle": "TraceDiet - Kaan Aydeniz",
+        "matClassTitle": "Industrial Material Classification - Kaan Aydeniz"
     },
     "nav": {
         "home": "Home",
@@ -90,6 +91,7 @@
         "openOnScratch": "Open on Scratch",
         "watchOnYoutube": "Watch on YouTube",
         "viewonGithub": "View on GitHub",
+        "viewLiveDemo": "View Live Demo",
         "projects": {
             "footAngle": {
                 "title": "FootAngle - Learning Angles Through Football",
@@ -152,6 +154,16 @@
                     "TraceDiet is a personalized, web-based health application designed to simplify the monitoring of daily caloric intake and physical progress. Developed as a full-stack project, the backend architecture is powered by Python, Flask, and SQLite, while the frontend utilizes HTML, CSS, and Bootstrap 5 to deliver an intuitive and responsive user experience.",
                     "Going beyond simple flat-rate calorie counting, the application integrates the scientifically backed Mifflin-St Jeor equation to calculate precise daily caloric needs based on user-specific metrics such as age, gender, weight, and height. The dynamic dashboard provides real-time updates on total calories consumed, current BMI, and progress toward target weights. Additionally, a dedicated progress logging system automatically recalculates these baseline metrics whenever a user updates their physical data.",
                     "Significant architectural choices were made to ensure the application is robust and user-friendly. To create a seamless plug-and-play setup, the app features an automated database initialization function written directly in Python, bypassing the need for manual SQL schema executions. On the frontend, standard Bootstrap hamburger menus were replaced with a custom flexbox-based navigation system, ensuring that core features remain symmetrically aligned and instantly accessible on mobile devices."
+                ]
+            },
+            "matClass": {
+                "title": "Industrial Material Classification Workspace",
+                "shortDescription": "A web application for managing industrial material classification workflows, built with React, TypeScript, and Siemens iX.",
+                "paragraphs": [
+                    "Industrial Material Classification Workspace is a web application designed to manage industrial material classification workflows through a structured and user-friendly interface. It provides a centralized workspace for searching projects, reviewing material information, and managing classification records.",
+                    "The application includes a dashboard for monitoring project statistics and classification statuses, a project search feature, and an interactive classification workspace powered by AG Grid React. Users can classify materials, automatically save their drafts, and review proposed changes before confirming or discarding them.",
+                    "Additional features include classification history with sorting and filtering, Excel export using ExcelJS, and internationalization support for English and Turkish. The application also simulates asynchronous API operations with loading, empty, and error states to demonstrate realistic application workflows.",
+                    "Built with React, TypeScript, Vite, and Siemens iX, the project focuses on component-based development, type safety, responsive design, and a consistent enterprise user interface. Vitest is used for unit and integration testing."
                 ]
             }
         }

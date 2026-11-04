@@ -7,7 +7,8 @@
         "parkingVideoTitle": "Paralel ve L Park Rehberi - Kaan Aydeniz",
         "2048Title": "2048 Oyunu - Kaan Aydeniz",
         "frictionRallyTitle": "Friction Rally - Kaan Aydeniz",
-        "traceDietTitle": "TraceDiet - Kaan Aydeniz"
+        "traceDietTitle": "TraceDiet - Kaan Aydeniz",
+        "matClassTitle": "Endüstriyel Malzeme Sınıflandırma - Kaan Aydeniz"
     },
     "nav": {
         "home": "Ana Sayfa",
@@ -90,6 +91,7 @@
         "openOnScratch": "Scratch'te Aç",
         "watchOnYoutube": "YouTube'da İzle",
         "viewonGithub": "GitHub'da İncele",
+        "viewLiveDemo": "Canlı Demoyu Görüntüle",
         "projects": {
             "footAngle": {
                 "title": "FootAngle - Futbol ile Açıları Öğrenme",
@@ -152,6 +154,16 @@
                     "TraceDiet, günlük kalori alımının ve fiziksel gelişimin takibini kolaylaştırmak için tasarlanmış kişiselleştirilmiş, web tabanlı bir sağlık uygulamasıdır. Full-stack bir proje olarak geliştirilen uygulamanın backend mimarisi Python, Flask ve SQLite ile güçlendirilmiş; frontend tarafında ise sezgisel ve her cihaza uyumlu (responsive) bir kullanıcı deneyimi sunmak için HTML, CSS ve Bootstrap 5 kullanılmıştır.",
                     "Basit ve standart kalori sayımının ötesine geçen uygulama, kullanıcının yaş, cinsiyet, kilo ve boy gibi kişisel metriklerine dayanarak en doğru günlük kalori ihtiyacını hesaplamak için bilimsel olarak kanıtlanmış Mifflin-St Jeor denklemini entegre eder. Dinamik kontrol paneli (dashboard); tüketilen toplam kalori, mevcut VKİ (Vücut Kitle İndeksi) ve hedef kiloya olan ilerleme durumu hakkında gerçek zamanlı güncellemeler sağlar. Ayrıca, özel gelişim kaydetme sistemi, kullanıcı fiziksel verilerini güncellediği anda bu temel metrikleri otomatik olarak yeniden hesaplar.",
                     "Uygulamanın sorunsuz ve kullanıcı dostu olmasını sağlamak için önemli mimari kararlar alınmıştır. Zahmetsiz bir 'tak-çalıştır' kurulumu oluşturmak amacıyla uygulama, manuel SQL şeması çalıştırma ihtiyacını ortadan kaldıran ve doğrudan Python kodu içine yazılmış otomatik bir veritabanı başlatma (initialization) fonksiyonuna sahiptir. Frontend tarafında ise standart Bootstrap hamburger menüleri kullanmak yerine flexbox tabanlı özel bir navigasyon sistemi tasarlanmış; böylece temel özelliklerin mobil cihazlarda simetrik olarak hizalanması ve tek tıkla erişilebilir kalması sağlanmıştır."
+                ]
+            },
+            "matClass": {
+                "title": "Endüstriyel Malzeme Sınıflandırma Çalışma Alanı",
+                "shortDescription": "Endüstriyel malzeme sınıflandırma süreçlerini yönetmek için React, TypeScript ve Siemens iX kullanılarak geliştirilmiş bir web uygulaması.",
+                "paragraphs": [
+                    "Endüstriyel Malzeme Sınıflandırma Çalışma Alanı, endüstriyel malzeme sınıflandırma süreçlerini yapılandırılmış ve kullanıcı dostu bir arayüz üzerinden yönetmek için geliştirilmiş bir web uygulamasıdır. Proje arama, malzeme bilgilerini inceleme ve sınıflandırma kayıtlarını yönetme işlemlerini merkezi bir çalışma alanında sunar.",
+                    "Uygulama; proje istatistiklerini ve sınıflandırma durumlarını takip etmeyi sağlayan bir kontrol paneli, proje arama özelliği ve AG Grid React ile geliştirilen etkileşimli bir sınıflandırma çalışma alanı içerir. Kullanıcılar malzemeleri sınıflandırabilir, taslak değişikliklerini otomatik olarak kaydedebilir ve önerilen değişiklikleri onaylamadan veya iptal etmeden önce inceleyebilir.",
+                    "Diğer özellikler arasında sıralama ve filtreleme seçeneklerine sahip sınıflandırma geçmişi, ExcelJS kullanılarak Excel'e veri aktarma ve İngilizce ve Türkçe  dil desteği yer alır. Ayrıca uygulama, gerçekçi uygulama iş akışlarını göstermek amacıyla yüklenme, boş veri ve hata durumlarıyla birlikte asenkron API işlemlerini simüle eder.",
+                    "React, TypeScript, Vite ve Siemens iX kullanılarak geliştirilen proje; bileşen tabanlı geliştirme, tip güvenliği, duyarlı tasarım ve tutarlı bir kurumsal kullanıcı arayüzüne odaklanır. Birim ve entegrasyon testleri için Vitest kullanılmıştır."
                 ]
             }
         }
