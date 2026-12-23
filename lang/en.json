@@ -43,6 +43,7 @@
             "title": "Programming",
             "items": [
                 "C",
+                "C#",
                 "C++",
                 "Python",
                 "JavaScript",
@@ -57,6 +58,8 @@
                 "Docker",
                 "Linux",
                 "Flask",
+                ".NET MAUI",
+                "SQLite",
                 "Articulate Storyline",
                 "Adobe Premiere Pro",
                 "Moodle",
