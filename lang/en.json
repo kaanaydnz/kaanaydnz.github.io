@@ -8,7 +8,8 @@
         "2048Title": "2048 Game - Kaan Aydeniz",
         "frictionRallyTitle": "Friction Rally - Kaan Aydeniz",
         "traceDietTitle": "TraceDiet - Kaan Aydeniz",
-        "matClassTitle": "Industrial Material Classification - Kaan Aydeniz"
+        "matClassTitle": "Industrial Material Classification - Kaan Aydeniz",
+        "diaryInkTitle": "DiaryInk - Kaan Aydeniz"
     },
     "nav": {
         "home": "Home",
@@ -164,6 +165,15 @@
                     "The application includes a dashboard for monitoring project statistics and classification statuses, a project search feature, and an interactive classification workspace powered by AG Grid React. Users can classify materials, automatically save their drafts, and review proposed changes before confirming or discarding them.",
                     "Additional features include classification history with sorting and filtering, Excel export using ExcelJS, and internationalization support for English and Turkish. The application also simulates asynchronous API operations with loading, empty, and error states to demonstrate realistic application workflows.",
                     "Built with React, TypeScript, Vite, and Siemens iX, the project focuses on component-based development, type safety, responsive design, and a consistent enterprise user interface. Vitest is used for unit and integration testing."
+                ]
+            },
+            "diaryInk": {
+                "title": "DiaryInk - Personal Diary Application",
+                "shortDescription": "A personal diary application built with .NET MAUI and C#, allowing users to create, edit, delete, and organize daily entries. All data is stored locally on the device using SQLite.",
+                "paragraphs": [
+                    "DiaryInk is a personal diary application designed to help users easily record their daily thoughts and experiences. Developed using .NET MAUI and C#, the application provides a simple and user-friendly interface for creating, viewing, editing, and deleting diary entries.",
+                    "The application consists of three main pages: Home Page, Add Entry Page, and Edit Entry Page. Users can create new entries, update the titles, dates, and content of existing entries, or delete entries they no longer need. The search functionality allows users to find entries by title, content, and date, while sorting options organize entries from newest to oldest or oldest to newest.",
+                    "SQLite is used for data management, with all diary entries stored locally on the device and preserved between application sessions. The project demonstrates multi-page application development, database operations, and fundamental mobile application architecture using C#, .NET MAUI, XAML, and SQLite."
                 ]
             }
         }

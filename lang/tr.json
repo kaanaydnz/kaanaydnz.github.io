@@ -8,7 +8,8 @@
         "2048Title": "2048 Oyunu - Kaan Aydeniz",
         "frictionRallyTitle": "Friction Rally - Kaan Aydeniz",
         "traceDietTitle": "TraceDiet - Kaan Aydeniz",
-        "matClassTitle": "Endüstriyel Malzeme Sınıflandırma - Kaan Aydeniz"
+        "matClassTitle": "Endüstriyel Malzeme Sınıflandırma - Kaan Aydeniz",
+        "diaryInkTitle": "DiaryInk - Kaan Aydeniz"
     },
     "nav": {
         "home": "Ana Sayfa",
@@ -164,6 +165,15 @@
                     "Uygulama; proje istatistiklerini ve sınıflandırma durumlarını takip etmeyi sağlayan bir kontrol paneli, proje arama özelliği ve AG Grid React ile geliştirilen etkileşimli bir sınıflandırma çalışma alanı içerir. Kullanıcılar malzemeleri sınıflandırabilir, taslak değişikliklerini otomatik olarak kaydedebilir ve önerilen değişiklikleri onaylamadan veya iptal etmeden önce inceleyebilir.",
                     "Diğer özellikler arasında sıralama ve filtreleme seçeneklerine sahip sınıflandırma geçmişi, ExcelJS kullanılarak Excel'e veri aktarma ve İngilizce ve Türkçe  dil desteği yer alır. Ayrıca uygulama, gerçekçi uygulama iş akışlarını göstermek amacıyla yüklenme, boş veri ve hata durumlarıyla birlikte asenkron API işlemlerini simüle eder.",
                     "React, TypeScript, Vite ve Siemens iX kullanılarak geliştirilen proje; bileşen tabanlı geliştirme, tip güvenliği, duyarlı tasarım ve tutarlı bir kurumsal kullanıcı arayüzüne odaklanır. Birim ve entegrasyon testleri için Vitest kullanılmıştır."
+                ]
+            },
+            "diaryInk": {
+                "title": "DiaryInk - Kişisel Günlük Uygulaması",
+                "shortDescription": ".NET MAUI ve C# kullanılarak geliştirilen, kullanıcıların günlük kayıtlarını oluşturmasına, düzenlemesine, silmesine ve yönetmesine olanak tanıyan bir günlük uygulaması. SQLite ile veriler cihaz üzerinde yerel olarak saklanır.",
+                "paragraphs": [
+                    "DiaryInk, kullanıcıların günlük düşüncelerini ve deneyimlerini kolayca kaydedebilmeleri için geliştirilmiş bir günlük uygulamasıdır. .NET MAUI ve C# kullanılarak geliştirilen uygulama, sade ve kullanıcı dostu bir arayüz üzerinden günlük kayıtlarının oluşturulmasını, görüntülenmesini, düzenlenmesini ve silinmesini sağlar.",
+                    "Uygulama üç temel sayfadan oluşur: Home Page, Add Entry Page ve Edit Entry Page. Kullanıcılar yeni kayıt oluşturabilir, mevcut kayıtların başlıklarını, tarihlerini ve içeriklerini düzenleyebilir veya artık ihtiyaç duymadıkları kayıtları silebilir. Ayrıca arama özelliği sayesinde kayıtlar başlık, içerik ve tarihe göre filtrelenebilir; sıralama seçeneğiyle kayıtlar yeniden eskiye veya eskiden yeniye doğru görüntülenebilir.",
+                    "Veri yönetimi için SQLite kullanılmıştır. Günlük kayıtları cihaz üzerinde yerel olarak saklanır ve uygulamanın yeniden açılmasıyla kaybolmaz. Proje; C#, .NET MAUI, XAML ve SQLite teknolojileriyle çok sayfalı uygulama geliştirme, veritabanı işlemleri ve temel mobil uygulama mimarisinin uygulanmasını göstermektedir."
                 ]
             }
         }
